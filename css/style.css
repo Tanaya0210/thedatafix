@@ -1454,3 +1454,61 @@ section {
     }
 
 }
+
+/* 17.2 Our Story */
+
+.about-story {
+    background: var(--color-primary);
+    padding: var(--section-padding) 0;
+}
+
+.about-story .section-label {
+    color: var(--color-secondary);
+}
+
+.about-story-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 36px;
+}
+
+.about-story-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4.5vw, 68px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--color-background);
+}
+
+.about-story-heading h2 em {
+    font-weight: 400;
+}
+
+.about-story-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.about-story-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--color-secondary);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .about-story {
+        padding: 64px 0;
+    }
+
+    .about-story-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+}
