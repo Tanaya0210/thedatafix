@@ -1595,3 +1595,122 @@ section {
     }
 
 }
+
+/* 17.4 Meet the Founder */
+
+.about-founder {
+    background: var(--color-background);
+    padding: var(--section-padding) 0;
+}
+
+.about-founder .container {
+    border-top: 1px solid var(--color-secondary);
+    padding-top: 64px;
+}
+
+.founder-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* Founder Photograph */
+
+.founder-image {
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+}
+
+.founder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Founder Information */
+
+.founder-designation {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-accent);
+}
+
+.founder-name {
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 5vw, 76px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--color-primary);
+    margin-top: 16px;
+}
+
+.founder-education {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--color-accent);
+    margin-top: 12px;
+}
+
+.founder-bio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.founder-bio p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--color-text);
+}
+
+/* Founder Quote */
+
+.founder-quote {
+    border-left: 2px solid var(--color-primary);
+    padding-left: 24px;
+    margin-top: 32px;
+}
+
+.founder-quote p {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-style: italic;
+    line-height: 1.3;
+    color: var(--color-primary);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .about-founder {
+        padding: 64px 0;
+    }
+
+    .about-founder .container {
+        padding-top: 40px;
+    }
+
+    .founder-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .founder-image {
+        max-width: 380px;
+    }
+
+    .founder-quote p {
+        font-size: 24px;
+    }
+
+}
