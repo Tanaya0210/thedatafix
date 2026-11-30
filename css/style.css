@@ -1,0 +1,203 @@
+
+/* ========================================
+   THE DATA FIX — GLOBAL DESIGN SYSTEM
+   ======================================== */
+
+/* 01. Brand Colours & Typography */
+
+:root {
+    --color-background: #fbfaf8;
+    --color-primary: #112539;
+    --color-secondary: #b8bfc6;
+    --color-text: #424c56;
+    --color-accent: #7a838b;
+
+    --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Inter', Arial, sans-serif;
+
+    --container-width: 1280px;
+    --section-padding: 100px;
+    --transition: 0.3s ease;
+}
+
+
+/* 02. Global Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+    background: var(--color-primary);
+    color: var(--color-background);
+}
+
+
+/* 03. Typography */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+h1 {
+    font-size: clamp(48px, 6vw, 96px);
+}
+
+h2 {
+    font-size: clamp(36px, 4vw, 64px);
+}
+
+h3 {
+    font-size: clamp(26px, 3vw, 36px);
+}
+
+p {
+    line-height: 1.8;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+
+/* 04. Layout */
+
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+section {
+    padding: var(--section-padding) 0;
+}
+
+.section-label {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--color-text);
+    margin-bottom: 20px;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid var(--color-secondary);
+}
+
+
+/* 05. Buttons */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 28px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: var(--color-background);
+    border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background: var(--color-text);
+    border-color: var(--color-text);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-outline:hover {
+    background: var(--color-primary);
+    color: var(--color-background);
+}
+
+
+/* 06. Accessibility */
+
+:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 5px;
+}
+
+
+/* 07. Responsive Design */
+
+@media (max-width: 768px) {
+
+    :root {
+        --section-padding: 64px;
+    }
+
+    .container {
+        width: 88%;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 13px 22px;
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
