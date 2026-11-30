@@ -1714,3 +1714,53 @@ section {
     }
 
 }
+
+/* 17.5 Founder Contact Links */
+
+.founder-contact {
+    border-top: 1px solid var(--color-secondary);
+    padding-top: 24px;
+    margin-top: 32px;
+}
+
+.founder-contact-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 16px;
+}
+
+.founder-socials {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 28px;
+}
+
+.founder-socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.founder-socials a svg {
+    width: 16px;
+    height: 16px;
+}
+
+.founder-socials a svg:last-child {
+    width: 12px;
+    height: 12px;
+}
+
+.founder-socials a:hover {
+    color: var(--color-accent);
+}
