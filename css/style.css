@@ -640,3 +640,51 @@ section {
     }
 }
 
+
+/* Services Overview — Refined Layout */
+
+.services-overview .services-heading {
+    font-size: clamp(38px, 4.5vw, 64px);
+    line-height: 1.15;
+    margin-bottom: 0;
+}
+
+.services-overview .services-grid {
+    margin-top: 40px;
+}
+
+.service-card h3 {
+    margin: 30px 0 20px;
+}
+
+.service-card p {
+    margin-bottom: 25px;
+}
+
+.service-features {
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    margin: 0 0 30px;
+    border-top: 1px solid var(--color-accent);
+}
+
+.service-features li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-accent);
+    font-size: 13px;
+    color: var(--color-background);
+}
+
+@media (max-width: 768px) {
+
+    .services-overview .services-heading {
+        font-size: clamp(34px, 7vw, 48px);
+    }
+
+    .services-overview .services-grid {
+        margin-top: 30px;
+    }
+}
+
+
