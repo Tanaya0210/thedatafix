@@ -1512,3 +1512,86 @@ section {
     }
 
 }
+
+/* 17.3 Our Philosophy */
+
+.about-philosophy {
+    background: var(--color-background);
+    padding: var(--section-padding) 0;
+}
+
+.philosophy-title {
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4.2vw, 64px);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    color: var(--color-primary);
+    margin-top: 28px;
+}
+
+.philosophy-title em {
+    font-weight: 400;
+}
+
+.philosophy-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-top: 24px;
+}
+
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 64px;
+}
+
+.philosophy-card {
+    border-top: 1px solid var(--color-secondary);
+    padding-top: 24px;
+}
+
+.philosophy-number {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    color: var(--color-accent);
+}
+
+.philosophy-card h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 3vw, 46px);
+    font-weight: 500;
+    color: var(--color-primary);
+    margin-top: 20px;
+}
+
+.philosophy-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-top: 16px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .about-philosophy {
+        padding: 64px 0;
+    }
+
+    .philosophy-title {
+        font-size: clamp(32px, 7vw, 48px);
+        letter-spacing: -0.5px;
+    }
+
+    .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 40px;
+    }
+
+}
