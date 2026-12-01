@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=13">
+    <link rel="stylesheet" href="css/style.css?v=14">
 </head>
 
 <body id="top">
@@ -223,7 +223,8 @@
                     understand your requirements.
                 </p>
 
-                <form id="enquiry-form">
+                <form id="enquiry-form" method="post" action="https://script.google.com/macros/s/AKfycbyJfcidfyczImpGuR1LtGfq1xqxZOdbj79OWwYwLNLw25RvXW5tVlmL8GPTac8BMvT2/exec">
+                    <div hidden aria-hidden="true"><label>Leave blank<input name="website" tabindex="-1" autocomplete="off"></label></div>
 
                     <div class="form-row">
 
@@ -418,7 +419,7 @@
 
                         <input type="checkbox"
                                id="privacy-consent"
-                               name="privacyConsent"
+                               name="privacyConsent" value="true"
                                required>
 
                         <label for="privacy-consent">
@@ -435,7 +436,7 @@
                     </div>
 
 
-                    <!-- Enabled once the backend is connected -->
+                    <!-- Native POST: gateway displays the actual submission result -->
 
                     <button type="submit"
                             id="submit-enquiry"
@@ -452,9 +453,7 @@
                        role="status"
                        aria-live="polite">
 
-                        Online enquiries will be available soon.
-                        In the meantime, please book a free
-                        discovery call or contact us on Instagram.
+                        Online enquiries are not yet open. Please do not submit confidential records or sensitive personal information.
 
                     </p>
 
