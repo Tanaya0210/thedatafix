@@ -2265,3 +2265,492 @@ section {
 
 }
 
+
+/* ========================================
+   19. CONTACT PAGE
+======================================== */
+
+
+/* 19.1 Contact Hero */
+
+.contact-hero {
+    background: var(--color-background);
+    padding: 120px 0;
+}
+
+.contact-hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 6vw, 88px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    color: var(--color-primary);
+    margin-top: 28px;
+}
+
+.contact-hero-title em {
+    font-weight: 400;
+}
+
+.contact-hero-description {
+    max-width: 580px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-top: 28px;
+}
+
+
+/* 19.2 Contact Section */
+
+.contact-section {
+    background: var(--color-primary);
+    color: var(--color-background);
+    padding: var(--section-padding) 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.contact-information .section-label {
+    color: var(--color-secondary);
+}
+
+.contact-information h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(40px, 4.5vw, 64px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--color-background);
+    margin-top: 26px;
+}
+
+.contact-intro {
+    font-size: 15px;
+    line-height: 1.85;
+    color: var(--color-secondary);
+    margin-top: 24px;
+}
+
+
+/* 19.3 Contact Channels */
+
+.contact-channels {
+    margin-top: 40px;
+    border-top: 1px solid rgba(184, 191, 198, 0.35);
+}
+
+.contact-channel {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(184, 191, 198, 0.35);
+    color: var(--color-background);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-channel > svg {
+    width: 23px;
+    height: 23px;
+    stroke-width: 1.5;
+    color: var(--color-secondary);
+}
+
+.contact-channel-label {
+    display: block;
+    color: var(--color-secondary);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.contact-channel-value {
+    display: block;
+    color: var(--color-background);
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.contact-channel .channel-arrow {
+    margin-left: auto;
+    width: 17px;
+    height: 17px;
+}
+
+.contact-channel:hover {
+    opacity: 0.75;
+}
+
+
+/* 19.4 Discovery Call Box */
+
+.discovery-call-box {
+    margin-top: 45px;
+    padding: 32px;
+    border: 1px solid rgba(184, 191, 198, 0.45);
+}
+
+.discovery-icon {
+    width: 28px;
+    height: 28px;
+    color: var(--color-secondary);
+    stroke-width: 1.4;
+    margin-bottom: 20px;
+}
+
+.discovery-call-box h3 {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--color-background);
+    margin-bottom: 18px;
+}
+
+.discovery-call-box p {
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--color-secondary);
+}
+
+.discovery-duration {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--color-secondary);
+    font-size: 12px;
+    margin: 24px 0;
+}
+
+.discovery-duration svg {
+    width: 16px;
+    height: 16px;
+    stroke-width: 1.5;
+}
+
+.discovery-call-box .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+}
+
+.discovery-note {
+    display: block;
+    color: var(--color-secondary);
+    font-size: 11px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* 19.5 Enquiry Form Panel */
+
+.contact-form-panel {
+    background: var(--color-background);
+    color: var(--color-text);
+    padding: 42px;
+}
+
+.contact-form-panel h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 3vw, 42px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--color-primary);
+}
+
+.form-intro {
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--color-text);
+    margin-top: 14px;
+    margin-bottom: 32px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+    min-width: 0;
+}
+
+.form-field > label,
+.form-field legend {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.form-field input:not([type="radio"]),
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid var(--color-secondary);
+    border-radius: 0;
+    background: var(--color-background);
+    color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: 14px;
+    padding: 14px;
+    outline: none;
+    transition: var(--transition);
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: var(--color-accent);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    border-color: var(--color-primary);
+    outline: 1px solid var(--color-primary);
+}
+
+.form-field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-field select {
+    cursor: pointer;
+}
+
+
+/* 19.6 Service Selection */
+
+.service-options {
+    border: none;
+    padding: 0;
+}
+
+.service-options legend {
+    margin-bottom: 16px;
+}
+
+.service-options .radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+.radio-option input {
+    accent-color: var(--color-primary);
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+
+/* 19.7 Privacy & Submission */
+
+.form-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 8px 0 26px;
+}
+
+.form-consent input {
+    accent-color: var(--color-primary);
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.form-consent label {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--color-text);
+}
+
+.form-consent a {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.enquiry-submit {
+    width: 100%;
+    justify-content: center;
+    font-family: var(--font-body);
+    cursor: pointer;
+}
+
+.enquiry-submit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.form-status {
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin-top: 16px;
+}
+
+
+/* 19.8 What Happens Next */
+
+.contact-next {
+    background: var(--color-background);
+    padding: var(--section-padding) 0;
+}
+
+.contact-next-title {
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4.5vw, 68px);
+    font-weight: 500;
+    line-height: 1.12;
+    color: var(--color-primary);
+    margin-top: 26px;
+}
+
+.contact-next-title em {
+    font-weight: 400;
+}
+
+.contact-next-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.contact-next-step {
+    border-top: 1px solid var(--color-secondary);
+    padding-top: 26px;
+}
+
+.contact-next-step > span {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--color-accent);
+}
+
+.contact-next-step h3 {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--color-primary);
+    margin-top: 20px;
+    margin-bottom: 14px;
+}
+
+.contact-next-step p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-text);
+}
+
+
+/* 19.9 Responsive Styling */
+
+@media (max-width: 1100px) {
+
+    .contact-grid {
+        gap: 40px;
+    }
+
+    .contact-form-panel {
+        padding: 30px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .discovery-call-box {
+        padding: 24px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        padding: 64px 0;
+    }
+
+    .contact-hero-title {
+        font-size: clamp(38px, 8vw, 56px);
+        letter-spacing: -0.5px;
+    }
+
+    .contact-hero-description {
+        font-size: 15px;
+    }
+
+    .contact-section,
+    .contact-next {
+        padding: 64px 0;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .contact-form-panel {
+        padding: 26px;
+    }
+
+    .contact-next-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 35px;
+    }
+
+    .contact-next-title {
+        font-size: clamp(36px, 8vw, 52px);
+    }
+
+    .discovery-call-box {
+        margin-top: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact-form-panel {
+        padding: 22px;
+    }
+
+    .form-field input:not([type="radio"]),
+    .form-field select,
+    .form-field textarea {
+        font-size: 16px;
+    }
+
+    .discovery-call-box .btn {
+        white-space: normal;
+    }
+
+}
+
+
