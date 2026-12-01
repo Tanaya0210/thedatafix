@@ -1764,3 +1764,504 @@ section {
 .founder-socials a:hover {
     color: var(--color-accent);
 }
+
+
+/* ========================================
+   18. SERVICES PAGE
+======================================== */
+
+
+/* 18.1 Services Hero */
+
+.services-hero {
+    background: var(--color-background);
+    padding: 120px 0;
+}
+
+.services-hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 6vw, 88px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    color: var(--color-primary);
+    margin-top: 28px;
+}
+
+.services-hero-title em {
+    font-weight: 400;
+}
+
+.services-hero-description {
+    max-width: 580px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-top: 28px;
+}
+
+.services-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+#digital-solutions,
+#business-analytics {
+    scroll-margin-top: 110px;
+}
+
+
+/* 18.2 Shared Service Styles */
+
+.service-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4.5vw, 68px);
+    font-weight: 500;
+    line-height: 1.12;
+    margin-top: 26px;
+}
+
+.service-heading em {
+    font-weight: 400;
+}
+
+.service-intro {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 24px;
+}
+
+.service-dark,
+.service-process,
+.services-contact {
+    background: var(--color-primary);
+    color: var(--color-background);
+}
+
+.service-dark .section-label,
+.service-process .section-label,
+.services-contact .section-label {
+    color: var(--color-secondary);
+}
+
+.service-dark h2,
+.service-dark h3,
+.service-process h2,
+.service-process h3,
+.services-contact h2 {
+    color: var(--color-background);
+}
+
+.service-dark p,
+.service-process p,
+.services-contact p {
+    color: var(--color-secondary);
+}
+
+.service-light,
+.service-engagement,
+.service-faq {
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+.service-light h2,
+.service-light h3,
+.service-engagement h2,
+.service-engagement h3,
+.service-faq h2 {
+    color: var(--color-primary);
+}
+
+
+/* 18.3 Service Capability Grid */
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 60px;
+}
+
+.service-detail-item {
+    position: relative;
+    padding: 32px;
+    border: 1px solid var(--color-secondary);
+    margin-right: -1px;
+    margin-bottom: -1px;
+}
+
+.service-dark .service-detail-item {
+    border-color: rgba(184, 191, 198, 0.35);
+}
+
+.service-number {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    color: var(--color-accent);
+}
+
+.service-dark .service-number {
+    color: var(--color-secondary);
+}
+
+.service-detail-item > svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 1.4;
+    margin-top: 24px;
+    margin-bottom: 20px;
+    color: var(--color-primary);
+}
+
+.service-dark .service-detail-item > svg {
+    color: var(--color-secondary);
+}
+
+.service-detail-item h3 {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.service-detail-item p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* 18.4 Illustrative Business Scenarios */
+
+.service-example {
+    margin-top: 70px;
+    padding-top: 36px;
+    border-top: 1px solid var(--color-secondary);
+}
+
+.service-dark .service-example {
+    border-color: rgba(184, 191, 198, 0.35);
+}
+
+.service-example-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.service-example-grid h3 {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.service-example-grid p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* 18.5 Deliverables */
+
+.service-deliverables {
+    margin-top: 60px;
+    padding-top: 35px;
+    border-top: 1px solid var(--color-secondary);
+}
+
+.service-dark .service-deliverables {
+    border-color: rgba(184, 191, 198, 0.35);
+}
+
+.service-deliverables h3 {
+    font-family: var(--font-heading);
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.service-deliverables p {
+    max-width: 720px;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 16px;
+    margin-bottom: 28px;
+}
+
+.service-light-button {
+    background: var(--color-background);
+    color: var(--color-primary);
+    border: 1px solid var(--color-background);
+}
+
+.service-light-button:hover {
+    background: transparent;
+    color: var(--color-background);
+}
+
+
+/* 18.6 How We Work */
+
+.service-process-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 55px;
+}
+
+.process-step {
+    border-top: 1px solid rgba(184, 191, 198, 0.45);
+    padding-top: 24px;
+}
+
+.process-step > span {
+    display: block;
+    color: var(--color-secondary);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.process-step h3 {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.process-step p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* 18.7 Engagement Options */
+
+.engagement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 50px;
+}
+
+.engagement-card {
+    padding: 32px;
+    border: 1px solid var(--color-secondary);
+}
+
+.engagement-card h3 {
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+.engagement-type {
+    display: block;
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.engagement-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.engagement-note {
+    font-size: 13px;
+    color: var(--color-text);
+    line-height: 1.7;
+    margin-top: 28px;
+}
+
+
+/* 18.8 Frequently Asked Questions */
+
+.service-faq {
+    padding-top: 0;
+}
+
+.faq-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    padding-top: 70px;
+    border-top: 1px solid var(--color-secondary);
+}
+
+.faq-heading .service-heading {
+    font-size: clamp(36px, 4vw, 56px);
+}
+
+.faq-list details {
+    border-bottom: 1px solid var(--color-secondary);
+}
+
+.faq-list details:first-child {
+    border-top: 1px solid var(--color-secondary);
+}
+
+.faq-list summary {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+    padding: 24px 38px 24px 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--color-primary);
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary::after {
+    content: "+";
+    position: absolute;
+    right: 4px;
+    top: 22px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.faq-list details[open] summary::after {
+    content: "−";
+}
+
+.faq-list details p {
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--color-text);
+    padding: 0 30px 24px 0;
+}
+
+
+/* 18.9 Contact Invitation */
+
+.services-contact {
+    text-align: center;
+}
+
+.services-contact .service-heading {
+    margin-top: 25px;
+}
+
+.services-contact p {
+    max-width: 550px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 25px auto 32px;
+}
+
+
+/* 18.10 Responsive Styling */
+
+@media (max-width: 1024px) {
+
+    .service-detail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-process-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .faq-layout {
+        gap: 40px;
+    }
+
+    .engagement-card {
+        padding: 24px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .services-hero {
+        padding: 64px 0;
+    }
+
+    .services-hero-title {
+        font-size: clamp(38px, 8vw, 56px);
+        letter-spacing: -0.5px;
+    }
+
+    .services-hero-description,
+    .service-intro {
+        font-size: 15px;
+    }
+
+    .services-hero-actions {
+        gap: 12px;
+    }
+
+    .service-detail-grid,
+    .service-example-grid,
+    .engagement-grid,
+    .faq-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .service-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-detail-item {
+        padding: 26px;
+    }
+
+    .service-example-grid {
+        gap: 28px;
+    }
+
+    .service-detail-grid,
+    .engagement-grid,
+    .service-process-grid {
+        margin-top: 35px;
+    }
+
+    .service-example,
+    .service-deliverables {
+        margin-top: 45px;
+    }
+
+    .faq-layout {
+        gap: 35px;
+        padding-top: 45px;
+    }
+
+    .service-heading {
+        font-size: clamp(36px, 8vw, 52px);
+    }
+
+    .services-contact p {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .service-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
